@@ -1,0 +1,63 @@
+.wcopc-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	line-height: 1.6;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.wcopc-badge--pending {
+	background: #fcf0cd;
+	color: #7d5b00;
+}
+
+.wcopc-badge--confirmed {
+	background: #c8e6c9;
+	color: #1b5e20;
+}
+
+.wcopc-meta-box .wcopc-status {
+	font-weight: 600;
+	margin: 0 0 6px;
+}
+
+.wcopc-meta-box .wcopc-status--pending {
+	color: #7d5b00;
+}
+
+.wcopc-meta-box .wcopc-status--confirmed {
+	color: #1b5e20;
+}
+
+.wcopc-meta-box .wcopc-status--na {
+	color: #666;
+	font-weight: normal;
+}
+
+.wcopc-meta-box .wcopc-desc {
+	color: #666;
+	margin: 0 0 10px;
+}
+
+.wcopc-meta-box .wcopc-confirm-btn {
+	margin-right: 6px;
+}
+
+.wcopc-meta-box .spinner {
+	float: none;
+	vertical-align: middle;
+}
+
+.wcopc-meta-box .wcopc-message {
+	margin-top: 8px;
+}
+
+.wcopc-meta-box .wcopc-message.wcopc-message--error {
+	color: #a00;
+}
+
+.wcopc-meta-box .wcopc-message.wcopc-message--success {
+	color: #1b5e20;
+}
